@@ -12,6 +12,8 @@ Eine Lesezeichen-Verwaltung zum Selbsthosten in **reinem PHP**, installiert mit 
 
 *Beispieldaten, erfunden für den Screenshot.*
 
+> ⚠️ **Vorher lesen:** LinkVault ist kostenlose Hobby-Software ohne jede Gewähr, die Nutzung erfolgt auf eigene Gefahr. Leg regelmäßig eigene `.lvbak`-Sicherungen an und bewahre den Wiederherstellungscode gut auf. Mehr im Haftungsausschluss am Ende.
+
 ## Funktionen
 
 - Lesezeichen mit verschachtelten Ordnern, Schlagwörtern, Favoriten, Notizen und Volltextsuche
@@ -241,6 +243,12 @@ Der Code enthält keine Zugangsdaten, Schlüssel oder persönlichen Angaben. All
 ## Sicherheitslücken melden
 
 Bitte ein Issue aufmachen. Lässt sich das Problem ausnutzen, beschreib es zuerst ohne fertigen Angriff.
+
+## ⚠️ Haftungsausschluss
+
+LinkVault ist kostenlose Hobby-Software und wird **so, wie es ist, ohne jede Gewähr** bereitgestellt. Es ist mit Sorgfalt gebaut und getestet, die Nutzung erfolgt aber **auf eigene Gefahr**. Lege regelmäßig eigene Sicherungen an (`.lvbak`) und bewahre den Wiederherstellungscode gut auf: ohne Passwort und Code kann niemand die Daten wiederherstellen, auch der Autor nicht. Wer LinkVault auf einem eigenen Server betreibt, ist für diesen Server, seine Updates und Sicherungen selbst verantwortlich.
+
+Wo diese Anleitung beschreibt, was LinkVault tut, prüft oder nie tut, steht dort, wie es gedacht und gebaut ist, keine Zusage und keine Garantie: Software kann Fehler haben, und Systeme, Dienste und andere Programme verhalten sich nicht immer wie erwartet. Soweit gesetzlich zulässig, haftet der Autor nicht für Schäden oder Datenverlust durch die Nutzung dieser Software. Siehe Abschnitte 15 und 16 der [Lizenz](LICENSE).
 
 ## Lizenz
 

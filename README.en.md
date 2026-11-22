@@ -14,6 +14,8 @@ Upload `linkvault-install.php`, open it in the browser, create the first account
 
 *Sample data, made up for the screenshot.*
 
+> ⚠️ **Before you start:** LinkVault is free hobby software without any warranty, and you use it at your own risk. Make your own `.lvbak` backups regularly and keep the recovery code safe. Details in the disclaimer at the end.
+
 ## Features
 
 - Bookmarks with nested folders, tags, favourites, notes, full-text search
@@ -243,6 +245,12 @@ The code contains no credentials, keys or personal data. Everything secret is cr
 ## Reporting security issues
 
 Please open an issue. If the problem is exploitable, describe it without a working exploit first.
+
+## ⚠️ Disclaimer
+
+LinkVault is free hobby software, provided **"as is", without any warranty or condition of any kind**. It was built and tested with care, but you use it **at your own risk**. Make your own backups (`.lvbak`) regularly and keep the recovery code safe: without password and code nobody can recover the data, the author included. If you run LinkVault on your own server, you are responsible for that server, its updates and backups.
+
+Where this README describes what LinkVault does, checks or never does, that is how it is designed to work, not a promise or guarantee: software can have bugs, and systems, services and other programs do not always behave as expected. As far as the applicable law allows, the author is not liable for any damages or data loss arising from the use of this software. See sections 15 and 16 of the [license](LICENSE).
 
 ## License
 
